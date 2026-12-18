@@ -1,11 +1,11 @@
 # Taxi Trip Duration Project Proposal 
 
-Student: Kevina Jepkong'a
-Course: Machine Learning Foundations
-Institution: Zindua School
-Project Area: Transport
-Dataset: TLC Trip Record Data
-Academic Year: 2026
+*Student:* Kevina Jepkong'a
+*Course:* Machine Learning Foundations
+*Institution:* Zindua School
+*Project Area:* Transport
+*Dataset:* TLC Trip Record Data
+*Academic Year:* 2026
 
 ## 1. Project Overview
 
@@ -36,9 +36,9 @@ To develop and evaluate machine learning models that predict taxi trip duration 
 
 ## 4. Dataset
 
-*\Source:*\ TLC Trip Record Data
+*Source:* TLC Trip Record Data
 
-*\Dataset:*\ 2025 Yellow Taxi Trip Data
+*Dataset:* 2025 Yellow Taxi Trip Data
 
 https://data.cityofnewyork.us/Transportation/2025-Yellow-Taxi-Trip-Data/irx2-vgm4/about_data
 
@@ -58,7 +58,7 @@ The project will follow these stages:
 
 ## 6. Proposed Machine Learning Algorithms
 
-\*Regression*\: Linear, XGBoost
+*Regression*: Linear, XGBoost
 
 ## 7. Tools and Technologies
 
