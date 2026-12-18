@@ -1,11 +1,11 @@
 # Taxi Trip Duration Project Proposal 
 
-*Student:* Kevina Jepkong'a.
-*Course:* Machine Learning Foundations.
-*Institution:* Zindua School.
-*Project Area:* Transport.
-*Dataset:* TLC Trip Record Data.
-*Academic Year:* 2026.
+**Student:** Kevina Jepkong'a  
+**Course:** Machine Learning Foundations  
+**Institution:** Zindua School  
+**Project Area:** Transport  
+**Dataset:** TLC Trip Record Data  
+**Academic Year:** 2026
 
 ## 1. Project Overview
 
@@ -36,9 +36,9 @@ To develop and evaluate machine learning models that predict taxi trip duration 
 
 ## 4. Dataset
 
-*Source:* TLC Trip Record Data
+**Source:** TLC Trip Record Data
 
-*Dataset:* 2025 Yellow Taxi Trip Data
+**Dataset:** 2025 Yellow Taxi Trip Data
 
 https://data.cityofnewyork.us/Transportation/2025-Yellow-Taxi-Trip-Data/irx2-vgm4/about_data
 
@@ -58,16 +58,16 @@ The project will follow these stages:
 
 ## 6. Proposed Machine Learning Algorithms
 
-*Regression*: Linear, XGBoost
+**Regression:** Linear, XGBoost
 
 ## 7. Tools and Technologies
 
-1. Python
-2. Jupyter Notebook
-3. Pandas and NumPy
-4. Matplotlib and Seaborn
-5. Scikit-learn
-6. Github
+- Python
+- Jupyter Notebook
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- Github
 
 ## 8. Model Evaluation
 
@@ -75,10 +75,10 @@ The models will be evaluated using MAE. MSE, RMSE and R-squared.
 
 ## 9. Expected Outcomes
 
-1. Cleaned and documented dataset.
-2. Exploratory data analysis.
-3. Trip duration prediction model.
-4. Model comparison and evaluation.
-5. Business recommendations.
-6. Dashboard.
+- Cleaned and documented dataset.
+- Exploratory data analysis.
+- Trip duration prediction model.
+- Model comparison and evaluation.
+- Business recommendations.
+- Dashboard.
 
