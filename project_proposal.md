@@ -1,15 +1,10 @@
 # Taxi Trip Duration Project Proposal 
 
 *Student:* Kevina Jepkong'a.
-
 *Course:* Machine Learning Foundations.
-
 *Institution:* Zindua School.
-
 *Project Area:* Transport.
-
 *Dataset:* TLC Trip Record Data.
-
 *Academic Year:* 2026.
 
 ## 1. Project Overview
